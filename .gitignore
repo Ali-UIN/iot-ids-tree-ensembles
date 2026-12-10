@@ -1,0 +1,23 @@
+# Raw and processed datasets (CIC licence: download them from the CIC site, see README)
+data/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Manuscript, reference PDFs and personal notes stay private
+artikel/*
+!artikel/_build/
+artikel/_build/*
+!artikel/_build/label_diad_berfile.py
+!artikel/_build/revisi_mayor.py
+!artikel/_build/revisi_host.py
+!artikel/_build/analisis.py
+!artikel/_build/ukur_waktu.py
+!artikel/_build/gambar.py
+!artikel/_build/waktu_terkontrol.csv
+referensi/
+HANDOFF.md
+RANGKUMAN_BELAJAR.md
+unduh_tahap1.js
+*.docx
+*.pdf

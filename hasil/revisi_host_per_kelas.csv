@@ -1,0 +1,7 @@
+skema,model,Benign,BruteForce,DDoS,DoS,Mirai,Recon,Web,DDoS->Mirai,Mirai->DDoS,DDoS/Mirai->other,other->DDoS/Mirai
+"attacker-held-out, all features",Random Forest,0.9983,0.8617,0.9672,0.9998,0.9632,0.9979,0.9563,63,74,0,0
+"attacker-held-out, all features",XGBoost,0.999,0.9888,0.9705,0.9999,0.9671,0.9988,0.9798,61,62,0,0
+"attacker-held-out, all features",LightGBM,0.9992,0.9775,0.9706,0.9999,0.967,0.9989,0.9818,57,66,0,0
+"attacker-held-out, without direct packet counts (64)",Random Forest,0.9982,0.8617,0.9672,0.9998,0.9633,0.998,0.9563,67,70,0,0
+"attacker-held-out, without direct packet counts (64)",XGBoost,0.999,0.9831,0.9734,0.9999,0.9705,0.9987,0.9787,53,57,1,0
+"attacker-held-out, without direct packet counts (64)",LightGBM,0.9991,0.9775,0.9703,0.9999,0.967,0.9989,0.9818,59,64,1,0
